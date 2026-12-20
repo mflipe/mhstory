@@ -37,6 +37,12 @@ Este repositório guarda a versão publicada do site, na branch `release`: `inde
 
 Para servir via GitHub Pages: **Settings → Pages → Deploy from a branch → branch `release` → pasta `/ (root)`**.
 
+## Comunidade
+
+- [Como contribuir](CONTRIBUTING.md) — correções com fonte são o que mais ajuda.
+- [Código de Conduta](CODE_OF_CONDUCT.md) · [Suporte](SUPPORT.md) · [Segurança](SECURITY.md)
+- [Licença MIT](LICENSE) para o código, design e textos originais do arquivo.
+
 ---
 
 *Projeto de fã, sem afiliação com a Capcom. Monster Hunter Stories é marca de seus respectivos detentores.*

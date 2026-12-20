@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Segurança (relato privado)
+    url: https://github.com/mflipe/mhstory/security/policy
+    about: Vulnerabilidades não vão em issue pública — veja a política de segurança.
+  - name: Como contribuir
+    url: https://github.com/mflipe/mhstory/blob/release/CONTRIBUTING.md
+    about: Regras do arquivo e o que ajuda de verdade.
