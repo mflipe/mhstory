@@ -9,11 +9,11 @@ Arquivo pessoal e de fã sobre o primeiro **Monster Hunter Stories** (3DS, 2016;
 Oito páginas dedicadas, com busca global e links profundos:
 
 - **Início** — atlas vivo com contadores do próprio arquivo e atalhos por intenção.
-- **Jogando** — guia sem spoiler, mapa interativo redesenhado, evolução do Rider (simulador reativo de nível/stats), 100 Lost Poogies com checklist, Prayer Pot, Achievements (50 do remaster, com sincronização assistida da Steam) e missões de campo: lacunas que só se coletam jogando.
+- **Jogando** — guia sem spoiler, mapa interativo redesenhado, evolução do Rider (simulador reativo de nível/stats), 100 Lost Poogies com checklist, Prayer Pot, Achievements (50 do remaster, com sincronização assistida da Steam), controles do remaster (incl. Quick Heal), notas e recompensas de batalha e 59 missões de campo — incluindo missões de foto — para coletar jogando as lacunas que só o jogo resolve.
 - **Monsties** — catálogo pesquisável dos 68 Monsties (Egg, Riding Action, Kinship Skill, tendências, retreat, stats) e comparador reativo 1 contra 1.
 - **Montar** — Genes e Bingo com simulador, banco de 105 Genes, montador de time, Weapons (183 formas em 100 linhas), Armor (205 formas em 109 linhas), Talismans, itens e glossários de skills.
-- **Ler** — história completa em envelopes de spoiler, personagens, Navirou (roupas e irmãos/Numbers), NPCs, mensagens dos ovos, Rider Card, placas e livros, Key Items, sistemas, versões, conteúdo online e downloads, entrevistas traduzidas em resumo, o registro de disponibilidade do anime *Ride On* e o guia mesclado anime × jogo, com contextualizações, divergências e resenhas dos 75 episódios.
-- **Comunidade** — conhecimento acumulado: tier lists com raciocínio, builds consagradas, pós-jogo, farm, PvP, speedruns, datamining e mods.
+- **Ler** — história completa em envelopes de spoiler, personagens, Navirou (roupas e irmãos/Numbers), NPCs, mensagens dos ovos, Rider Card, placas e livros, Key Items, sistemas, versões, conteúdo online e downloads, entrevistas traduzidas em resumo, o registro de disponibilidade do anime *Ride On*, o guia mesclado anime × jogo com contextualizações, divergências e resenhas dos 75 episódios, o Manual de Monsties dos encerramentos, as legendas PT-BR dos 75 episódios feitas pelo autor do arquivo, o Media Trigger Plus como lost media e o Courier do StreetPass.
+- **Comunidade** — conhecimento acumulado: tier lists com raciocínio, builds consagradas, pós-jogo, farm, PvP, speedruns, datamining e mods — com uma seção contida de curiosidades e desejos futuros sobre mods do remaster, marcada como conteúdo externo e não oficial.
 - **Diário** — diário do Rider, marcos e selos, tudo salvo no navegador.
 - **Arquivo** — fontes, lacunas, glossário EN–PT, histórico do projeto e a página DELTA, que apresenta o registro de decisões, evidências e estados do próprio arquivo em tabelas.
 
